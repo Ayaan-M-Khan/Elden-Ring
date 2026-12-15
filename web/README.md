@@ -13,7 +13,7 @@ Long ago the Sun-Bell rang each dawn from the top of the world, and its note kep
 You need [Node.js](https://nodejs.org) 18 or later.
 
 ```sh
-npm install
+npm ci
 npm run dev       # play at the address Vite prints, usually http://localhost:5173
 npm run build     # production build into dist/
 npm run preview   # serve the production build

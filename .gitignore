@@ -1,4 +1,5 @@
 __pycache__/
 *.pyc
+/save.txt
 web/node_modules/
 web/dist/

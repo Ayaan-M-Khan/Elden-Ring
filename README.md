@@ -1,27 +1,33 @@
 # Elden Ring Turn-Based Game
 
-A turn-based RPG in two versions.
+A turn-based RPG in two versions. Choose a class, fight bosses one encounter at a time, and use what you earn to prepare for the next area.
+
+| Edition | Where it runs | Start here |
+| --- | --- | --- |
+| Elden Ring Turn-Based Game | Python terminal | `python main.py` |
+| Ashveil | Browser | [Web setup and game guide](web/README.md) |
 
 ## Python terminal game
 
-Run it with Python 3:
+From the repository root, run it with Python 3. The terminal game uses the Python standard library.
 
 ```sh
 python main.py
 ```
 
-You create a character from 8 classes, then fight minions and bosses area by area. You earn runes, shop for gear, and choose one of two endings. Progress saves to `save.txt` after every shop visit.
+Create a character from eight classes, earn runes, shop for gear, and choose one of two endings. The game creates a local `save.txt` at the first checkpoint. Load it when you restart to continue your run.
 
-- `main.py`: the player, combat, saving and the main story loop.
-- `storyline.py`: enemies, areas, story text and the shop.
-- `EROldSave.py`: an older copy of the game.
+- [`main.py`](main.py) contains the player, combat, saving, and the main story loop.
+- [`storyline.py`](storyline.py) contains enemies, areas, story text, and the shop.
 
 ## Ashveil: the browser version (`web/`)
 
-A React + Vite version with the same systems and an animated UI, set in an original world. See [web/README.md](web/README.md).
+Ashveil uses React and Vite and takes the combat and progression systems into an original world. Use Node.js 18 or later.
 
 ```sh
 cd web
-npm install
+npm ci
 npm run dev
 ```
+
+Open the local URL Vite prints. For controls and production build instructions, see the [Ashveil guide](web/README.md).
