@@ -1,5 +1,7 @@
 # Elden Ring Turn-Based Game
 
+The terminal edition is versioned in [VERSION](VERSION). Ashveil keeps its browser version in [web/package.json](web/package.json).
+
 A turn-based RPG in two versions. Choose a class, fight bosses one encounter at a time, and use what you earn to prepare for the next area.
 
 | Edition | Where it runs | Start here |
